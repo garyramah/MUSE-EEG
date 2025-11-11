@@ -1,0 +1,4 @@
+muselsl
+numpy
+scipy
+pyqtgraph
